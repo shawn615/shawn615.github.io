@@ -32,7 +32,8 @@ window.siteContent = {
       segments: [
         { text: 'One paper was accepted to ' },
         { text: 'ECCV 2026 Workshop on Scalable 3D Scene Generation and Geometric Scene Understanding', url: 'https://s3dsgr.github.io/' },
-        { text: '.' }
+        { text: '.' },
+        { text: '(Spotlight)', kind: 'highlight' }
       ]
     },
     {
@@ -129,7 +130,7 @@ window.siteContent = {
         { name: 'Nojun Kwak', url: 'http://scholar.google.co.kr/citations?user=h_8-1M0AAAAJ&hl=en' },
         { name: 'Kwang Moo Yi', url: 'https://www.cs.ubc.ca/~kmyi/' }
       ],
-      venue: 'ECCV 2026 Workshop on Scalable 3D Scene Generation and Geometric Scene Understanding',
+      venue: 'ECCV 2026 Workshop on Scalable 3D Scene Generation and Geometric Scene Understanding (Spotlight)',
       summary:
         '3D object reconstruction under occlusion using Gaussian Splatting and diffusion-based inpainting for geometry completion in challenging real scenes.',
       media: { type: 'video', src: 'images/roodi.mp4', alt: 'ROODI project preview' },
