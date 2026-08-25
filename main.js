@@ -7,7 +7,7 @@ function renderLinks(links) {
 }
 
 function highlightVenueText(text) {
-  return text.replace(/\((Oral|Journal Track|Qualcomm Innovation Fellowship Korea 2023 Winner)\)/g, '<span class="venue-highlight">($1)</span>');
+  return text.replace(/\((Oral|Journal Track|Qualcomm Innovation Fellowship Korea 2023 Winner|Spotlight)\)/g, '<span class="venue-highlight">($1)</span>');
 }
 
 function renderAuthor(author) {
