@@ -129,6 +129,26 @@ window.siteContent = {
   ],
   publications: [
     {
+      id: 'logocolor',
+      title: 'LoGoColor: Local-Global 3D Colorization for 360 Scenes',
+      authors: [
+        { name: 'Yeonjin Chang', url: 'https://yeonjin-chang.github.io/' },
+        { name: 'Juhwan Cho', url: 'https://scholar.google.co.kr/citations?hl=en&user=SKAOLIMAAAAJ' },
+        { name: 'Seunghyeon Seo', isMe: true },
+        { name: 'Wonsik Shin', url: 'https://scholar.google.co.kr/citations?hl=en&user=xWBNuGkAAAAJ' },
+        { name: 'Nojun Kwak', url: 'http://scholar.google.co.kr/citations?user=h_8-1M0AAAAJ&hl=en' }
+      ],
+      venue: 'AAAI 2027',
+      summary:
+        '3D colorization for 360 scenes that improves local fidelity and global consistency across viewpoints, a useful step toward controllable multi-view scene editing.',
+      media: { type: 'video', src: 'images/logocolor.mp4', alt: 'LoGoColor project preview' },
+      links: [
+        { label: 'Project Page', url: 'https://yeonjin-chang.github.io/LoGoColor/' },
+        { label: 'arXiv', url: 'https://www.arxiv.org/abs/2512.09278' }
+      ],
+      selected: false
+    },
+    {
       id: 'roodi',
       title: 'ROODI: Reconstructing Occluded Objects with Denoising Inpainters',
       authors: [
@@ -189,26 +209,6 @@ window.siteContent = {
       links: [
         { label: 'Project Page', url: 'https://dhk1349.github.io/bm25v/' },
         { label: 'arXiv', url: 'https://arxiv.org/abs/2603.05781' }
-      ],
-      selected: false
-    },
-    {
-      id: 'logocolor',
-      title: 'LoGoColor: Local-Global 3D Colorization for 360 Scenes',
-      authors: [
-        { name: 'Yeonjin Chang', url: 'https://yeonjin-chang.github.io/' },
-        { name: 'Juhwan Cho', url: 'https://scholar.google.co.kr/citations?hl=en&user=SKAOLIMAAAAJ' },
-        { name: 'Seunghyeon Seo', isMe: true },
-        { name: 'Wonsik Shin', url: 'https://scholar.google.co.kr/citations?hl=en&user=xWBNuGkAAAAJ' },
-        { name: 'Nojun Kwak', url: 'http://scholar.google.co.kr/citations?user=h_8-1M0AAAAJ&hl=en' }
-      ],
-      venue: 'Under Review',
-      summary:
-        '3D colorization for 360 scenes that improves local fidelity and global consistency across viewpoints, a useful step toward controllable multi-view scene editing.',
-      media: { type: 'video', src: 'images/logocolor.mp4', alt: 'LoGoColor project preview' },
-      links: [
-        { label: 'Project Page', url: 'https://yeonjin-chang.github.io/LoGoColor/' },
-        { label: 'arXiv', url: 'https://www.arxiv.org/abs/2512.09278' }
       ],
       selected: false
     },
