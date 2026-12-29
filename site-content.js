@@ -28,6 +28,14 @@ window.siteContent = {
   },
   news: [
     {
+      label: 'Dec. 2026:',
+      segments: [
+        { text: 'One paper was accepted to ' },
+        { text: 'AAAI 2027', url: 'https://aaai.org/conference/aaai/aaai-27/' },
+        { text: '.' }
+      ]
+    },
+    {
       label: 'Aug. 2026:',
       segments: [
         { text: 'One paper was accepted to ' },
